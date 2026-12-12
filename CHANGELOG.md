@@ -590,6 +590,10 @@ semver.
 
 ### Fixes
 
+- A progress bar's `success`, `warning` and `danger` variants keep their colour in the `pragmatic` and
+  `pragmatic-gold` themes, and in every theme the engine generates in the Pragmatic language: a theme
+  rule painted every `.pdx-progress-bar` with the primary and beat the variants. The default bar is
+  still the primary, as in every theme.
 - `pdx-flag` draws its stripes on whole device pixels, and equal: the width is four thirds of the
   height rounded so that three vertical stripes share it exactly at the screen's scale, followed when
   the scale changes; the straight shapes draw with crisp edges, so no blended column shows between two

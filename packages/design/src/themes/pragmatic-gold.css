@@ -135,7 +135,6 @@
 [pdx-theme="pragmatic-gold"] .pdx-toggle:checked:not(:where([pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]), [pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]) *)) { background: var(--pdx-color-primary); }
 [pdx-theme="pragmatic-gold"] .pdx-checkbox:checked:not(:where([pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]), [pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]) *)) { background-color: var(--pdx-color-primary); border-color: var(--pdx-color-primary); }
 [pdx-theme="pragmatic-gold"] .pdx-radio:checked:not(:where([pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]), [pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]) *)) { border-color: var(--pdx-color-primary); box-shadow: inset 0 0 0 4px var(--pdx-color-primary); }
-[pdx-theme="pragmatic-gold"] .pdx-progress-bar:not(:where([pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]), [pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]) *)) { background: var(--pdx-color-primary); }
 [pdx-theme="pragmatic-gold"] .pdx-page[aria-current="page"]:not(:where([pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]), [pdx-theme="pragmatic-gold"] [pdx-theme]:not([pdx-theme="pragmatic-gold"]) *)) { border-radius: var(--pdx-radius-full); }
 
 /* Table: gold header */
